@@ -101,7 +101,7 @@ Os testes de domínio (`DriverTest`, `TripTest`, `VehicleTest`) são unitários.
 
 Por ser um projeto de estudo, ficaram de fora:
 
-- Segredo do JWT e credenciais do banco ficam no `application.yml` (em um projeto real iriam para variáveis de ambiente).
+- Segredo do JWT e credenciais do banco ficam no `application.yml`
 - Não há endpoint para promover/alterar a role de um usuário.
 - Não há endpoints para alterar nome, email ou senha de um usuário.
 - Sem refresh token nem logout (o token vale até expirar, 24h).
